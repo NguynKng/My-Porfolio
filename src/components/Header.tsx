@@ -1,6 +1,7 @@
 import { ArrowDownToLine, Menu, Moon, Sun, X } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
 import { Link, useLocation } from "react-router-dom";
+import ReadingProgress from "./ReadingProgress";
 
 const tabs = ["Home", "About", "Projects", "Experience", "Skills", "Contact"];
 type Theme = "light" | "dark";
@@ -88,6 +89,7 @@ export default function Header() {
   ));
   return (
     <header className="site-header" data-scrolled={scrolled || open || location.pathname !== "/"}>
+      <ReadingProgress />
       <div className="section-shell header-inner">
         <Link className="wordmark" to="/" state={{ scrollTo: "HOME" }} onClick={closeMenu}>NguynKng</Link>
         <nav className="desktop-nav" aria-label="Main navigation">{navigationLinks}</nav>

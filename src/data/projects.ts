@@ -8,6 +8,7 @@ export type Project = {
   category?: string;
   description: string;
   previewImage: string;
+  thumbnailImages?: { light: string; dark: string };
   technologies: string[];
   contributions: string[];
   detailMedia: { type: "image" | "video"; src: string; label?: string; width?: number; height?: number }[];
@@ -68,6 +69,10 @@ export const projects: Project[] = [
     team: 3,
     description: "A web and mobile social platform with real-time messaging, voice/video calls, e-commerce, AI-assisted moderation, and a Gemini-powered chatbot.",
     previewImage: `${bingbongAssetBase}/og-image.jpg`,
+    thumbnailImages: {
+      light: `${bingbongAssetBase}/screenshots/screenshot-01.png`,
+      dark: `${bingbongAssetBase}/screenshots/screenshot-02.png`,
+    },
     technologies: ["React", "Node.js", "Express.js", "MongoDB", "Socket.IO", "WebRTC", "Python", "Flask", "Docker", "React Native", "Perspective API", "Tesseract OCR", "YOLOv8", "Gemini API"],
     contributions: [
       "Led a three-person team building a social network with built-in shops on web and a React Native mobile app; owned the backend and web frontend, and set up the initial mobile app before handing it to two teammates.",
@@ -102,6 +107,10 @@ export const projects: Project[] = [
     period: "Mar 2026 - Sep 2026",
     description: "A responsive AI photo editor with Canvas-based editing, batch background removal, multi-format export, and internationalized SEO.",
     previewImage: "/logo/pixedit-og-image.jpg",
+    thumbnailImages: {
+      light: `${pixeditAssetBase}/screenshot-5.jpg`,
+      dark: `${pixeditAssetBase}/screenshot-1.jpg`,
+    },
     technologies: ["Next.js", "Canvas API", "Cloudflare Pages", "React", "TypeScript", "Tailwind CSS", "REST APIs", "Cloudflare Pages Functions"],
     contributions: [
       "Built a responsive Canvas-based AI photo editor with six image-processing tool categories.",
